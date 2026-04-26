@@ -118,6 +118,7 @@ These accounts are created by `UserSeeder` for quick verification:
 | `POST` | `/api/v1/auth/refresh` | Yes | Refresh the active JWT and return a new token payload. |
 | `POST` | `/api/v1/auth/logout` | Yes | Invalidate the current JWT. |
 | `GET` | `/api/v1/auth/me` | Yes | Return the authenticated user and roles. |
+| `GET` | `/api/v1/health` | No | Lightweight health check for uptime probes and local smoke tests. |
 | `GET` | `/api/v1/posts` | Yes | List posts visible to the current role, using Redis cache. |
 | `POST` | `/api/v1/posts` | Yes (`admin`, `editor`) | Create a new post owned by the authenticated user. |
 | `GET` | `/api/v1/posts/{post}` | Yes | View a single post if the policy allows visibility. |
